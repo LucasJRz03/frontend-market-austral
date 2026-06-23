@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@theme {
+  /*Principales*/
+  --color-fondo: #DFE0E2;
+  --color-primario: #040C12;
+  --color-secundario: #002330;
+  --color-complementario: #EB5160;
+
+  /*textos*/
+  --color-texto1: #1A1A1A;
+  --color-texto-transparente: #1A1A1A82;
+  --color-texto2: #D5D5D5;
+
+  /*inputs*/
+  --color-fondo-input: #F5F5F5;
+  --color-fondo-input-transparent: #E3DFDF;
+  --color-error-input: #D90707;
+  --color-error: #D90707;
+  /*tipografía*/
+  --font-besley: "Besley", serif;
+  --font-abeezee: "ABeeZee", sans-serif; 
+  
+  /*estados productos*/
+  --color-estado-activo: #4ADE80;
+  --color-texto-activo: #14532D;
+
+  --color-estado-inactivo: #F87171;
+  --color-texto-inactivo: #7F1D1D;
+
+  --color-estado-pendiente: #FACC15;
+  --color-texto-pendiente: #713F12;
+
+  /* tabla */
+--color-tabla-fondo: #EAEAEA;
+--color-miniatura-fondo: #D1D1D1;
+
+/* acciones */
+--color-boton-editar: #0A1F2D;
+--color-boton-eliminar: #4A0B0B;
+--color-texto-blanco: #FFFFFF;
+
+}
